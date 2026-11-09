@@ -1826,5 +1826,19 @@
       <type>血漿</type>
       <place>三重（新）</place>
     </record>
+      <record id="261">
+      <date>2026-10-25</date>
+      <year>2026</year>
+      <yearMonth>2026/10</yearMonth>
+      <type>血漿</type>
+      <place>三重（新）</place>
+    </record>
+      <record id="262">
+      <date>2026-11-08</date>
+      <year>2026</year>
+      <yearMonth>2026/11</yearMonth>
+      <type>血漿</type>
+      <place>三重（新）</place>
+    </record>
   </records>
 </bloodDonationData>
